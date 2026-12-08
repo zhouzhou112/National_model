@@ -1,0 +1,84 @@
+{
+  "status": "PASS",
+  "smoke": false,
+  "technologies": [
+    {
+      "technology": "onwind",
+      "grid_count": 15344,
+      "hours": 8760,
+      "cf_min": 0.0,
+      "cf_max": 0.949999988079071,
+      "installed_capacity_gw": 592.999999971,
+      "positive_capacity_grids": 3022,
+      "fallback_counts": {
+        "same_grid_primary_technology": 15309,
+        "same_grid_mixed_wind": 35
+      },
+      "exact_source_readback": "PASS",
+      "value_stream_sha256": "d1b9fcf336d8decba9a6140f5a3141488c2672342befa2547f6d8d81dd280528"
+    },
+    {
+      "technology": "offwind",
+      "grid_count": 1310,
+      "hours": 8760,
+      "cf_min": 0.0,
+      "cf_max": 0.949999988079071,
+      "installed_capacity_gw": 46.999999998,
+      "positive_capacity_grids": 119,
+      "fallback_counts": {
+        "same_grid_primary_technology": 1300,
+        "same_grid_mixed_wind": 10
+      },
+      "exact_source_readback": "PASS",
+      "value_stream_sha256": "3c0eb333aafa52339500eee678522e1f5e89012a025551632702a31e871cead0"
+    },
+    {
+      "technology": "upv",
+      "grid_count": 15338,
+      "hours": 8760,
+      "cf_min": 0.0,
+      "cf_max": 1.0,
+      "installed_capacity_gw": 669.999999993,
+      "positive_capacity_grids": 3068,
+      "fallback_counts": {
+        "same_grid_primary_technology": 15309,
+        "nearest_same_province_land_pv_grid": 29
+      },
+      "exact_source_readback": "PASS",
+      "value_stream_sha256": "cfd1da23edc3f84b3442bd7b729d465b86cab2912754ad56a5d13532d2c78098"
+    },
+    {
+      "technology": "dpv",
+      "grid_count": 15421,
+      "hours": 8760,
+      "cf_min": 0.0,
+      "cf_max": 1.0,
+      "installed_capacity_gw": 530.000000002,
+      "positive_capacity_grids": 2436,
+      "fallback_counts": {
+        "same_grid_primary_technology": 15309,
+        "nearest_same_province_land_pv_grid": 112
+      },
+      "exact_source_readback": "PASS",
+      "value_stream_sha256": "1e95843fc6d743f10a9b198a9b47de5bec6764d4ea8cf12a411ffde347b041f3"
+    }
+  ],
+  "grid_count": 16609,
+  "cohort_max_error_gw": {
+    "onwind": 4.440892098500626e-16,
+    "offwind": 2.220446049250313e-16,
+    "upv": 4.440892098500626e-16,
+    "dpv": 1.0061396160665481e-16
+  },
+  "source_files_unchanged": true,
+  "source_files_fingerprinted": 10398,
+  "source_bytes_fingerprinted": 725174547,
+  "time_begin_bj": "2025-01-01 00:00:00",
+  "time_end_bj": "2025-12-31 23:00:00",
+  "source_hour_counts": {
+    "2024": 8,
+    "2025": 8752
+  },
+  "exact_all_cell_readback": true,
+  "elapsed_seconds": 108.0779999999977
+}

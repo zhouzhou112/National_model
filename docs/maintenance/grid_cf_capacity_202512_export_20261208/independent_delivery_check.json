@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "technology_checks": {
+    "onwind": {
+      "csv_capacity_max_error_mw": 4.547473508864641e-13,
+      "decoded_beijing_time": "PASS",
+      "annual_cf_csv_matches_netcdf": "PASS",
+      "grid_count": 15344
+    },
+    "offwind": {
+      "csv_capacity_max_error_mw": 1.1368683772161603e-13,
+      "decoded_beijing_time": "PASS",
+      "annual_cf_csv_matches_netcdf": "PASS",
+      "grid_count": 1310
+    },
+    "upv": {
+      "csv_capacity_max_error_mw": 2.2737367544323206e-13,
+      "decoded_beijing_time": "PASS",
+      "annual_cf_csv_matches_netcdf": "PASS",
+      "grid_count": 15338
+    },
+    "dpv": {
+      "csv_capacity_max_error_mw": 9.094947017729282e-13,
+      "decoded_beijing_time": "PASS",
+      "annual_cf_csv_matches_netcdf": "PASS",
+      "grid_count": 15421
+    }
+  },
+  "common_pv_source_mapping_equal": true,
+  "zip": {
+    "zip_path": "D:\\codeenv\\pycharmproject\\National_RL\\National_model\\outputs\\exports\\grid_cf_capacity_2025_20261208_v1.zip",
+    "zip_bytes": 743363763,
+    "zip_sha256": "5eab4f7d7c3af7b1c98bd0a2b4226b35c22bbe3b79963c84f2c4a4632208a7d4",
+    "zip_members_verified": true,
+    "manifest_sha256": "24973c3000c7c10091f5766e61e213b7b932f723ade76a46fcad6d92afa2f974"
+  }
+}
